@@ -9,11 +9,11 @@ Q007	What was the duration in days of the 2014-2016 West Africa epidemic?	factoi
 Q008	How many Ebola treatment labs did Guinea have during the 2014 epidemic?	factoid
 Q009	What percentage of contacts were successfully monitored in the 2021 DRC outbreak?	factoid
 Q010	How many confirmed Ebola cases have been reported in the UK since 1976?	factoid
-Q011	What was the primary factor in Nigeria's successful Ebola containment in 2014?	multiple_choice
-Q012	Which Ebola virus species does NOT cause severe disease in humans?	multiple_choice
-Q013	What was the main difference between the 2014 DRC outbreak and the West Africa epidemic?	multiple_choice
-Q014	Which monoclonal antibody is approved for Ebola Zaire treatment?	multiple_choice
-Q015	What significantly improved in Guinea's response between 2014 and 2021?	multiple_choice
+Q011	What was the primary factor in Nigeria's successful Ebola containment in 2014? A) Advanced hospital facilities B) International military intervention C) Early detection and community contact tracing D) Experimental vaccine deployment	multiple_choice
+Q012	Which Ebola virus species does NOT cause severe disease in humans? A) Ebola virus (Zaire) B) Sudan virus C) Reston virus D) Bundibugyo virus	multiple_choice
+Q013	What was the main difference between the 2014 DRC outbreak and the West Africa epidemic? A) Virus species B) Urban vs rural transmission patterns C) International response speed D) Healthcare worker infection rates	multiple_choice
+Q014	Which monoclonal antibody is approved for Ebola Zaire treatment? A) REGN-EB3 (Inmazeb) B) Remdesivir C) ZMapp D) Favipiravir	multiple_choice
+Q015	What significantly improved in Guinea's response between 2014 and 2021? A) Vaccine availability B) Laboratory testing turnaround time C) International funding D) All of the above	multiple_choice
 Q016	Which countries experienced international spread during the 2014-2016 West Africa epidemic?	list
 Q017	What are the three key factors that helped contain the 2011 Uganda single-case outbreak?	list
 Q018	Which health areas were most affected in the 2025 DRC outbreak?	list
@@ -29,11 +29,11 @@ Q027	What was the incubation period range for Ebola virus disease?	factoid
 Q028	How many mobile diagnostic laboratories were deployed in the 2017 DRC outbreak?	factoid
 Q029	What percentage of health alerts were investigated in the 2021 DRC outbreak?	factoid
 Q030	How many doses of the two-dose Ebola vaccine regimen are required?	factoid
-Q031	Which factor was NOT identified as a key difference between West Africa and previous outbreaks?	multiple_choice
-Q032	What was the primary natural reservoir for Ebola virus identified in research?	multiple_choice
-Q033	Which country successfully contained Ebola despite being Africa's most populated city?	multiple_choice
-Q034	What was the main challenge in the 2017 DRC Likati outbreak response?	multiple_choice
-Q035	Which Ebola vaccine is suitable for outbreak response due to single-dose administration?	multiple_choice
+Q031	Which factor was NOT identified as a key difference between West Africa and previous outbreaks? A) Urban transmission B) Population mobility C) Virus mutation rate D) International response scale	multiple_choice
+Q032	What was the primary natural reservoir for Ebola virus identified in research? A) Monkeys B) Fruit bats C) Forest antelopes D) Swine	multiple_choice
+Q033	Which country successfully contained Ebola despite being Africa's most populated city? A) Lagos, Nigeria B) Kinshasa, DRC C) Kampala, Uganda D) Conakry, Guinea	multiple_choice
+Q034	What was the main challenge in the 2017 DRC Likati outbreak response? A) Community resistance B) Remote location access C) Lack of vaccines D) Urban transmission	multiple_choice
+Q035	Which Ebola vaccine is suitable for outbreak response due to single-dose administration? A) rVSV-ZEBOV (ERVEBO) B) Ad26.ZEBOV-GP C) MVA-BN-Filo D) Both B and C	multiple_choice
 Q036	Which three countries were most affected by the 2014-2016 West Africa epidemic?	list
 Q037	What are the three basic principles for Ebola containment identified from previous outbreaks?	list
 Q038	Which international agencies provided laboratory support during the 2012 DRC Bundibugyo outbreak?	list
@@ -49,11 +49,11 @@ Q047	How many health zones were affected in the 2020 DRC Equateur outbreak?	fact
 Q048	What percentage of cases in the 2025 DRC outbreak were from Dikolo and Bulape?	factoid
 Q049	How many contacts were identified from 23 initial cases in Guinea's 2021 outbreak?	factoid
 Q050	What was the turnaround time for Ebola testing in Guinea by 2021?	factoid
-Q051	What was the primary mode of transmission identified in the 2020 DRC Equateur outbreak?	multiple_choice
-Q052	Which factor was CRITICAL for Nigeria's successful contact tracing?	multiple_choice
-Q053	What distinguished the 2021 DRC outbreak response from previous outbreaks?	multiple_choice
-Q054	Which Ebola virus species was responsible for the 2021 Guinea outbreak?	multiple_choice
-Q055	What was the main improvement in laboratory capacity between 2014 and 2021 in Guinea?	multiple_choice
+Q051	What was the primary mode of transmission identified in the 2020 DRC Equateur outbreak? A) Airborne transmission B) New animal spillover event C) Sexual transmission D) Water contamination	multiple_choice
+Q052	Which factor was CRITICAL for Nigeria's successful contact tracing? A) Advanced technology B) Military enforcement C) Community involvement D) International experts	multiple_choice
+Q053	What distinguished the 2021 DRC outbreak response from previous outbreaks? A) Zero healthcare worker infections B) New experimental treatments C) International travel bans D) Mass quarantine measures	multiple_choice
+Q054	Which Ebola virus species was responsible for the 2021 Guinea outbreak? A) Sudan virus B) Bundibugyo virus C) Ebola virus (Zaire) D) Taï Forest virus	multiple_choice
+Q055	What was the main improvement in laboratory capacity between 2014 and 2021 in Guinea? A) International sample shipping B) In-country testing capability C) Genetic sequencing speed D) Sample storage capacity	multiple_choice
 Q056	What are the three licensed vaccines mentioned for Ebola virus prevention?	list
 Q057	Which body fluids are considered highly infectious during symptomatic Ebola infection?	list
 Q058	What are the key components of the community approach to Ebola control in DRC?	list
@@ -69,11 +69,11 @@ Q067	How many Ebola treatment centers were rehabilitated in Guinea's 2021 outbre
 Q068	What was the case fatality ratio in the 2021 DRC outbreak?	factoid
 Q069	How many trained mobilizers were deployed in Guinea's 2021 outbreak?	factoid
 Q070	What was the cost of containing Guinea's 2021 outbreak?	factoid
-Q071	What was the primary cause of the 2021 Guinea outbreak according to genetic sequencing?	multiple_choice
-Q072	Which diagnostic method is used for acute Ebola infection detection?	multiple_choice
-Q073	What was the main logistical challenge in the 2017 DRC outbreak?	multiple_choice
-Q074	Which country experienced concurrent Ebola outbreaks in different regions in 2020?	multiple_choice
-Q075	What was the key success factor in the 2011 Uganda single-case containment?	multiple_choice
+Q071	What was the primary cause of the 2021 Guinea outbreak according to genetic sequencing? A) New animal spillover B) Imported case from neighboring country C) Persistent infection from 2014-2016 survivor D) Laboratory accident	multiple_choice
+Q072	Which diagnostic method is used for acute Ebola infection detection? A) ELISA antibody test B) Reverse-transcriptase PCR C) Rapid antigen test D) Viral culture	multiple_choice
+Q073	What was the main logistical challenge in the 2017 DRC outbreak? A) Community resistance B) Lack of healthcare workers C) Remoteness of the area D) Vaccine distribution	multiple_choice
+Q074	Which country experienced concurrent Ebola outbreaks in different regions in 2020? A) Guinea B) Uganda C) Democratic Republic of Congo D) Sierra Leone	multiple_choice
+Q075	What was the key success factor in the 2011 Uganda single-case containment? A) Advanced hospital isolation B) Rapid laboratory diagnosis C) Community quarantine D) International expert deployment	multiple_choice
 Q076	What are the three key improvements in Guinea's health security between 2014 and 2021?	list
 Q077	Which animal species have been identified as sources of human Ebola infection?	list
 Q078	What are the main components of supportive therapy for Ebola patients?	list
