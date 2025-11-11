@@ -1,0 +1,16 @@
+Source: CDC Outbreak Information
+
+UNITED STATES EBOLA RESPONSE DURING WEST AFRICA EPIDEMIC
+
+During the West Africa Ebola outbreak, 11 people were treated for Ebola virus infection in the U.S., two of whom died. The majority were infected with the Ebola virus outside of the U.S. and either medically evacuated into the U.S. for treatment or entered the country as a regular airline passenger.
+
+U.S. Cases:
+- Species: Orthoebolavirus zairense
+- Reported number of cases: 4
+- Reported number of deaths and percentage of fatal cases: 1 (25%)
+
+Significant Events:
+Two nurses who cared for a sick Ebola patient contracted the disease, marking the first known transmission of Ebola disease in the United States. Both recovered.
+
+Response Coordination:
+CDC collaborated with U.S. Customs and Border Protection, Department of Homeland Security, and state and local public health departments to screen travelers returning from Ebola-affected countries, provide safe transport for patients being assessed for Ebola disease, and strengthen preparedness and infection control in hospitals.

@@ -1,0 +1,31 @@
+Source: UK Government Health Security Agency
+
+EBOLA PREVENTION AND VACCINES
+
+INFECTION PREVENTION:
+- Patient isolation
+- Strict barrier nursing techniques
+- Proper personal protective equipment (PPE)
+- Special care with invasive procedures (IV lines, handling blood/secretions)
+- Prompt and safe burial or cremation of deceased (bodies remain highly infectious)
+
+LICENSED VACCINES (for Ebola Zaire virus):
+
+1. rVSV-ZEBOV vaccine (ERVEBO®):
+   - Protects against EVD caused by EBOV
+   - For adults over 18 years
+   - Single intramuscular injection
+   - Suitable for outbreak response (single dose provides rapid protection)
+   - SAGE/WHO recommendation: Revaccinate after 6 months if among contacts
+
+2. Two-dose vaccine (Ad26.ZEBOV-GP + MVA-BN-Filo):
+   - First dose: Ad26.ZEBOV-GP (Zabdeno)
+   - Second dose: MVA-BN-Filo (Mvabea) after 8 weeks
+   - For adults and children over one year
+   - Not suitable for outbreak response (requires 2 doses)
+   - Booster dose of Ad26.ZEBOV-GP available after 4 months if at immediate risk
+
+CURRENT VACCINE LIMITATIONS:
+- No licensed vaccines for Sudan virus disease (SVD)
+- rVSV-ZEBOV does not provide cross-protection against SUDV
+- SUDV vaccines in development stages, some with Phase 1 data

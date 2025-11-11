@@ -1,0 +1,106 @@
+question_id	question	question_type
+Q001	How many confirmed cases were reported in the 2025 Uganda Sudan virus outbreak?	factoid
+Q002	What was the case fatality rate in the 2014-2016 West Africa epidemic?	factoid
+Q003	Which Ebola virus species has the highest fatality rate without treatment?	factoid
+Q004	How many healthcare workers were infected during the 2018-2020 DRC outbreak?	factoid
+Q005	What year was the Bundibugyo virus first discovered?	factoid
+Q006	How many people were vaccinated against Ebola in Guinea during the 2021 outbreak?	factoid
+Q007	What was the duration in days of the 2014-2016 West Africa epidemic?	factoid
+Q008	How many Ebola treatment labs did Guinea have during the 2014 epidemic?	factoid
+Q009	What percentage of contacts were successfully monitored in the 2021 DRC outbreak?	factoid
+Q010	How many confirmed Ebola cases have been reported in the UK since 1976?	factoid
+Q011	What was the primary factor in Nigeria's successful Ebola containment in 2014?	multiple_choice
+Q012	Which Ebola virus species does NOT cause severe disease in humans?	multiple_choice
+Q013	What was the main difference between the 2014 DRC outbreak and the West Africa epidemic?	multiple_choice
+Q014	Which monoclonal antibody is approved for Ebola Zaire treatment?	multiple_choice
+Q015	What significantly improved in Guinea's response between 2014 and 2021?	multiple_choice
+Q016	Which countries experienced international spread during the 2014-2016 West Africa epidemic?	list
+Q017	What are the three key factors that helped contain the 2011 Uganda single-case outbreak?	list
+Q018	Which health areas were most affected in the 2025 DRC outbreak?	list
+Q019	What are the four Ebola virus species known to cause disease in humans?	list
+Q020	Which African countries have reported Ebola outbreaks caused by Sudan virus?	list
+Q021	What was the case fatality rate in the 2022 Uganda Sudan virus outbreak?	factoid
+Q022	How many Ebola outbreaks has the DRC experienced since 1976?	factoid
+Q023	What percentage of cases in the 2021 Guinea outbreak were healthcare workers?	factoid
+Q024	How long can Ebola virus persist in semen according to 2016 studies?	factoid
+Q025	What was the total economic cost of the 2014-2016 West Africa epidemic?	factoid
+Q026	How many people were screened at border points during Guinea's 2021 outbreak?	factoid
+Q027	What was the incubation period range for Ebola virus disease?	factoid
+Q028	How many mobile diagnostic laboratories were deployed in the 2017 DRC outbreak?	factoid
+Q029	What percentage of health alerts were investigated in the 2021 DRC outbreak?	factoid
+Q030	How many doses of the two-dose Ebola vaccine regimen are required?	factoid
+Q031	Which factor was NOT identified as a key difference between West Africa and previous outbreaks?	multiple_choice
+Q032	What was the primary natural reservoir for Ebola virus identified in research?	multiple_choice
+Q033	Which country successfully contained Ebola despite being Africa's most populated city?	multiple_choice
+Q034	What was the main challenge in the 2017 DRC Likati outbreak response?	multiple_choice
+Q035	Which Ebola vaccine is suitable for outbreak response due to single-dose administration?	multiple_choice
+Q036	Which three countries were most affected by the 2014-2016 West Africa epidemic?	list
+Q037	What are the three basic principles for Ebola containment identified from previous outbreaks?	list
+Q038	Which international agencies provided laboratory support during the 2012 DRC Bundibugyo outbreak?	list
+Q039	What are the key symptoms during the initial phase of Ebola infection?	list
+Q040	Which districts in Uganda were affected by the November 2012 Sudan virus outbreak?	list
+Q041	How many confirmed cases were reported in the 2022 DRC North Kivu outbreak?	factoid
+Q042	What was the fatality rate in the 2012 DRC Bundibugyo virus outbreak?	factoid
+Q043	How many Emergency Operations Centers did Guinea have by 2021?	factoid
+Q044	What percentage of Ebola cases show external bleeding according to 2014 data?	factoid
+Q045	How many trained field epidemiologists did Guinea have by 2021?	factoid
+Q046	What was the average incubation period for Ebola virus disease?	factoid
+Q047	How many health zones were affected in the 2020 DRC Equateur outbreak?	factoid
+Q048	What percentage of cases in the 2025 DRC outbreak were from Dikolo and Bulape?	factoid
+Q049	How many contacts were identified from 23 initial cases in Guinea's 2021 outbreak?	factoid
+Q050	What was the turnaround time for Ebola testing in Guinea by 2021?	factoid
+Q051	What was the primary mode of transmission identified in the 2020 DRC Equateur outbreak?	multiple_choice
+Q052	Which factor was CRITICAL for Nigeria's successful contact tracing?	multiple_choice
+Q053	What distinguished the 2021 DRC outbreak response from previous outbreaks?	multiple_choice
+Q054	Which Ebola virus species was responsible for the 2021 Guinea outbreak?	multiple_choice
+Q055	What was the main improvement in laboratory capacity between 2014 and 2021 in Guinea?	multiple_choice
+Q056	What are the three licensed vaccines mentioned for Ebola virus prevention?	list
+Q057	Which body fluids are considered highly infectious during symptomatic Ebola infection?	list
+Q058	What are the key components of the community approach to Ebola control in DRC?	list
+Q059	Which countries border the affected region in Guinea's 2021 outbreak?	list
+Q060	What types of international assistance did CDC provide during the 2018-2020 DRC outbreak?	list
+Q061	How many cases were retrospectively identified in the 2021 DRC North Kivu outbreak?	factoid
+Q062	What was the fatality rate among healthcare workers in the 2014 Nigeria outbreak?	factoid
+Q063	How many people were vaccinated in DRC during the 2021 outbreak?	factoid
+Q064	What was the duration of the 2021 Guinea Ebola outbreak?	factoid
+Q065	How many samples were tested during the 2021 DRC outbreak?	factoid
+Q066	What percentage of contacts were seen on October 12, 2025 in the DRC outbreak?	factoid
+Q067	How many Ebola treatment centers were rehabilitated in Guinea's 2021 outbreak?	factoid
+Q068	What was the case fatality ratio in the 2021 DRC outbreak?	factoid
+Q069	How many trained mobilizers were deployed in Guinea's 2021 outbreak?	factoid
+Q070	What was the cost of containing Guinea's 2021 outbreak?	factoid
+Q071	What was the primary cause of the 2021 Guinea outbreak according to genetic sequencing?	multiple_choice
+Q072	Which diagnostic method is used for acute Ebola infection detection?	multiple_choice
+Q073	What was the main logistical challenge in the 2017 DRC outbreak?	multiple_choice
+Q074	Which country experienced concurrent Ebola outbreaks in different regions in 2020?	multiple_choice
+Q075	What was the key success factor in the 2011 Uganda single-case containment?	multiple_choice
+Q076	What are the three key improvements in Guinea's health security between 2014 and 2021?	list
+Q077	Which animal species have been identified as sources of human Ebola infection?	list
+Q078	What are the main components of supportive therapy for Ebola patients?	list
+Q079	Which countries provided technical assistance during the 2020 DRC Equateur outbreak?	list
+Q080	What are the key elements of safe burial practices for Ebola victims?	list
+Q081	How many confirmed and probable cases were reported in the 2025 DRC outbreak?	factoid
+Q082	What was the attack rate among healthcare workers in the 2014 Nigeria outbreak?	factoid
+Q083	Which Ebola virus species has the lowest fatality rate in humans?	factoid
+Q084	How many border control screenings were conducted during DRC's 2021 outbreak?	factoid
+Q085	What was the primary treatment focus for Ebola patients based on 2014 observations?	factoid
+Q086	Which countries had established CDC collaborations before their Ebola outbreaks?	list
+Q087	What was the main difference in community resistance between West and Central Africa?	factoid
+Q088	How many alerts were triggered and investigated in Guinea's 2021 outbreak?	factoid
+Q089	What was the timeline from symptom onset to outbreak declaration in Guinea's 2021 outbreak?	factoid
+Q090	Which health areas had not reported new cases for extended periods in the 2025 DRC outbreak?	list
+Q091	What was the case detection to verification time in Guinea's 2021 outbreak?	factoid
+Q092	How many Ebola survivors were there from the West Africa epidemic?	factoid
+Q093	What was the primary factor enabling rapid response in Guinea's 2021 outbreak?	factoid
+Q094	Which organizations coordinated the response in Guinea's 2021 outbreak?	list
+Q095	What was the main improvement in DRC's laboratory capacity between 2018 and 2021?	factoid
+Q096	How many regional laboratories were available in DRC by 2021?	factoid
+Q097	What was the key community engagement strategy in DRC's outbreak response?	factoid
+Q098	Which virus persistence sites were identified for potential transmission risks?	list
+Q099	What was the vaccination strategy for high-risk groups in Guinea's 2021 outbreak?	factoid
+Q100	How did genetic sequencing help understand the 2021 Guinea outbreak origin?	factoid
+Q101	What was the main factor in DRC's ability to contain the 2014 outbreak vs West Africa's spread?	factoid
+Q102	How many cases were needed to declare the 2025 DRC outbreak controlled?	factoid
+Q103	What was the primary surveillance improvement in DRC between 2018 and 2021?	factoid
+Q104	Which countries implemented successful border screening during Ebola outbreaks?	list
+Q105	What was the key difference in fatality rates between evacuated patients and local treatments?	factoid

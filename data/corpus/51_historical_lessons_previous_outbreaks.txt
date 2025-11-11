@@ -1,0 +1,9 @@
+Source: National Academies Press - The Ebola Epidemic in West Africa: Proceedings of a Workshop
+
+HISTORICAL LESSONS FROM PREVIOUS EBOLA OUTBREAKS
+
+Historical analysis of Ebola outbreaks reveals several crucial lessons that were successfully applied in Central Africa but initially overlooked in West Africa. David Heymann of Public Health England emphasized foundational understandings gained from nearly four decades of Ebola experience: Ebola virus is transmitted through blood and bodily fluids rather than airborne means, and that nosocomial transmission involving healthcare workers can drive disease throughout entire communities if not prevented.
+
+Community outbreaks typically end spontaneously as residents learn how to prevent transmission, but when the virus enters hospital settings, significant amplification occurs due to the difficulty of recognizing early-stage Ebola symptoms, which are relatively mild and common to several febrile diseases. This puts health workers who care for these patients at risk of infection and ignites chains of transmission that can rapidly expand outbreaks beyond community boundaries.
+
+Experience from the Democratic Republic of Congo demonstrates that when Ebola virus is introduced in villages, most outbreaks will stop spontaneously with limited geographic spread. However, when introduced into hospital settings, substantial amplification occurs with much longer chains of transmission. All seven Ebola outbreaks that have occurred in the DRC have been geographically confined, even when infected people reached the capital city Kinshasa, where few secondary infections occurred.

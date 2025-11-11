@@ -1,0 +1,21 @@
+Source: CDC Outbreak Information
+
+2018-2020 DEMOCRATIC REPUBLIC OF CONGO 10TH EBOLA OUTBREAK
+
+On August 1, 2018, the DRC government declared its 10th Ebola outbreak in North Kivu province of eastern DRC. This became the second-largest Ebola outbreak in history after the 2014-2016 West Africa epidemic.
+
+Outbreak Statistics:
+- Species: Orthoebolavirus zairense
+- Reported number of cases: 3,470*
+- Reported number of deaths and percentage of fatal cases: 2,287* (66%)
+
+Geographic Spread:
+Cases were also reported in Ituri and South Kivu provinces, and in Uganda. The outbreak demonstrated significant regional spread beyond the initial epicenter.
+
+International Response:
+CDC assisted the DRC government, neighboring countries, and local and international partners to coordinate activities and provide technical guidance related to laboratory testing, contact tracing, infection control, border health screening, data management, risk communication and health education, vaccination, and logistics.
+
+Note on Statistics:
+*In 2019, four cases confirmed in Uganda were attributed to cross-border movement from DRC and recorded in both countries. These cases died in DRC and are reported in the DRC death count.
+
+The outbreak was declared over by the World Health Organization (WHO) on June 25, 2020, lasting nearly two years.

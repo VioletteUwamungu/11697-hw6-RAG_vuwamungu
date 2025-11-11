@@ -1,0 +1,18 @@
+Source: CDC Outbreak Information
+
+2012 DEMOCRATIC REPUBLIC OF CONGO BUNDIBUGYO VIRUS OUTBREAK
+
+The outbreak occurred in the Orientale province in the northeast of the country. This represents one of the significant outbreaks caused by the Bundibugyo virus species.
+
+Outbreak Statistics:
+- Species: Orthoebolavirus bundibugyoense
+- Reported number of cases: 38* (laboratory-confirmed only)
+- Reported number of deaths and percentage of fatal cases: 13* (34%)
+
+International Laboratory Support:
+CDC and the Public Health Agency of Canada (PHAC) provided laboratory support through a field laboratory in Isiro Health Zone, as well as through the CDC/UVRI (Uganda Virus Research Institute) laboratory in Uganda. This multi-country laboratory collaboration enhanced diagnostic capabilities during the outbreak.
+
+Epidemiological Context:
+This outbreak in DRC had no epidemiologic link to the Ebola outbreak occurring in the Kibaale district of Uganda at the same time, demonstrating independent emergence of different Ebola virus species in neighboring countries.
+
+*Note: Numbers reflect laboratory-confirmed cases only

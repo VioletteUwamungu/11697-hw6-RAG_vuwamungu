@@ -1,0 +1,29 @@
+Source: UK Government Health Security Agency
+
+EBOLA TRANSMISSION AND NATURAL RESERVOIR
+
+NATURAL RESERVOIR:
+- Believed to be fruit bats from the Pteropodidae family
+- Non-human primates (chimpanzees, gorillas) are incidental hosts, not reservoirs
+- They develop severe, fatal illness and don't maintain viral circulation
+- EBOV RNA detected in chimpanzees, gorillas and forest antelopes
+
+ANIMAL-TO-HUMAN TRANSMISSION:
+- Introduced through contact with blood, organs, or other bodily fluids of infected animals
+- First human case in West Africa outbreak (2014-2016) likely exposed to bats
+- Documented in people handling infected chimpanzees, gorillas and forest antelopes in Cote d'Ivoire, Republic of the Congo and Gabon
+
+HUMAN-TO-HUMAN TRANSMISSION:
+- Direct contact with blood, organs, or other bodily fluids of infected person
+- Contact with contaminated objects (needles, soiled clothing)
+- Burial practices involving direct contact with bodies
+- Sexual contact with convalescent cases or survivors (virus can persist in semen over a year)
+
+HIGH-RISK GROUPS:
+- Healthcare workers without proper infection prevention controls
+- Home caregivers of infected individuals
+- Laboratory workers (lab-acquired cases reported in England 1976 and Russia 1996, 2004)
+
+NO EVIDENCE FOR:
+- Transmission through intact skin
+- Spread through coughing or sneezing

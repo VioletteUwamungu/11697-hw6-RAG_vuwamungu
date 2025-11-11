@@ -1,0 +1,13 @@
+Source: CDC Outbreak Information
+
+2022 DEMOCRATIC REPUBLIC OF CONGO EQUATEUR PROVINCE EBOLA OUTBREAK
+
+On April 23, 2022, the Ministry of Health of the Democratic Republic of the Congo (DRC) declared an outbreak of Ebola disease in Mbandaka city, Equateur Province.
+
+Outbreak Statistics:
+- Species: Orthoebolavirus zairense
+- Reported number of cases: 5
+- Reported number of deaths and percentage of fatal cases: 5 (100%)
+
+Outbreak Context:
+This was the 14th Ebola outbreak in DRC and marked the third in a series of outbreaks in Equateur province since 2018. Sequencing data from the first confirmed case in this outbreak indicated that this was a new spillover event from an animal to a person and was not directly linked to previous outbreaks. The following four cases were epidemiologically linked, or had known contact with an Ebola patient, and were reported from Mbandaka and Wangata health zones. The outbreak was declared over on July 4, 2022.

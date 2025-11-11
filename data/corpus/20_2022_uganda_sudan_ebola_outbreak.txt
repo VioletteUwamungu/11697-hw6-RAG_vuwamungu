@@ -1,0 +1,12 @@
+Source: CDC Outbreak Information
+
+2022 UGANDA SUDAN VIRUS EBOLA OUTBREAK
+
+On September 20, 2022, the Ministry of Health confirmed an outbreak of Ebola (Sudan virus) in Mubende District, in western Uganda. This announcement came after a patient with a suspected viral hemorrhagic fever (VHF) was identified and isolated at Mubende Regional Referral Hospital. A sample from the patient was sent to the VHF laboratory at the Uganda Virus Research Institute, where Ebola disease (species Orthoebolavirus sudanense) was confirmed.
+
+Outbreak Statistics:
+- Species: Orthoebolavirus sudanense
+- Reported number of cases: 164 (142 confirmed, 22 probable)
+- Reported number of deaths and percentage of fatal cases: 55 (34%)
+
+This marks the sixth Ebola outbreak in Uganda. Five of the six have been caused by the Sudan virus. The outbreak was declared over on January 11, 2023.

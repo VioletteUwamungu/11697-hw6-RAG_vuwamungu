@@ -1,0 +1,13 @@
+Source: CDC Outbreak Information
+
+2014 DEMOCRATIC REPUBLIC OF CONGO EQUATEUR PROVINCE EBOLA OUTBREAK
+
+The outbreak occurred in multiple villages in the vicinity of Boende town but was limited to the Équateur province in the western part of the country.
+
+Outbreak Statistics:
+- Species: Orthoebolavirus zairense
+- Reported number of cases: 69
+- Reported number of deaths and percentage of fatal cases: 49 (71%)
+
+Virological Significance:
+The Ebola virus variant that caused this outbreak was closely related to the one that caused the 1995 outbreak in Kikwit, indicating that this outbreak was not related to the large outbreak happening at the same time in West Africa. This demonstrates how multiple, genetically distinct Ebola outbreaks can occur simultaneously in different regions.

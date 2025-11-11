@@ -1,0 +1,26 @@
+Source: UK Government Health Security Agency
+
+EBOLA DIAGNOSIS AND TREATMENT
+
+DIAGNOSTIC CHALLENGES:
+- Early symptoms non-specific and similar to malaria, typhoid, meningitis
+- Laboratory diagnosis must be under high-level biological containment
+- UK diagnosis performed by Rare and Imported Pathogens Laboratory
+
+DIAGNOSTIC METHOD:
+- Reverse-transcriptase polymerase chain reaction (PCR) for viral RNA
+
+TREATMENT APPROACH:
+- Intensive supportive therapy required
+- Intravenous fluids or oral rehydration with electrolytes
+- Maintenance of oxygen status and blood pressure
+
+SPECIFIC THERAPEUTICS (for Ebola Zaire virus only):
+- REGN-EB3 (Inmazeb™) - monoclonal antibody
+- mAb114 (Ebanga™) - monoclonal antibody
+- WHO recommends these for laboratory-confirmed EVD patients
+- Also for neonates 7 days or younger with unconfirmed EVD status born to confirmed mothers
+
+CURRENT LIMITATIONS:
+- No licensed therapeutics for Sudan virus (SUDV) or other Ebolavirus species except EBOV
+- Treatment primarily supportive care for non-Zaire species

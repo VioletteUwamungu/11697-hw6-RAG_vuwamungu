@@ -1,0 +1,15 @@
+Source: CDC Outbreak Information
+
+2012 UGANDA KIBAALE DISTRICT SUDAN VIRUS OUTBREAK
+
+The outbreak occurred in June 2012 in Kibaale District, Uganda.
+
+Outbreak Statistics:
+- Species: Orthoebolavirus sudanense
+- Reported number of cases: 11* (laboratory-confirmed only)
+- Reported number of deaths and percentage of fatal cases: 4* (36%)
+
+Laboratory Diagnostics:
+Laboratory tests of blood samples were conducted by Uganda Virus Research Institute (UVRI) and CDC, showcasing the established laboratory collaboration between Ugandan and U.S. institutions for rapid outbreak response.
+
+*Note: Numbers reflect laboratory-confirmed cases only

@@ -1,0 +1,13 @@
+Source: CDC Outbreak Information
+
+2025 UGANDA SUDAN VIRUS EBOLA OUTBREAK
+
+In January 2025, Uganda experienced an outbreak of Ebola caused by Orthoebolavirus sudanense (Sudan virus). On January 30, 2025, Ugandan health officials reported a confirmed case of Ebola (Sudan virus) in a patient who died at a national referral hospital in the capital, Kampala. The patient sought care at multiple healthcare facilities and traveled using public transportation within Uganda.
+
+Outbreak Statistics:
+- Species: Orthoebolavirus sudanense
+- Reported number of cases: 12 confirmed; 2 probable
+- Reported number of deaths and percentage of fatal cases: 4 (30%)
+
+Response Efforts:
+CDC provided surveillance and laboratory technical assistance to the response, assisting with case investigation and contact tracing, and helping to establish mortality surveillance and survivor programs. The Ministry of Health declared the outbreak over on April 26, 2025.

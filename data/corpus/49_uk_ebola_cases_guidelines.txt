@@ -1,0 +1,24 @@
+Source: UK Government Health Security Agency
+
+UK EBOLA CASES AND GUIDELINES
+
+UK CASE HISTORY:
+- Since 1976: 4 confirmed cases of EBOD reported in the UK
+- 1976: One laboratory-acquired case
+- 2014-2015: Three cases in healthcare workers associated with West African epidemic
+- No UK deaths from EBOD
+
+UK GUIDELINES AND SERVICES:
+- Specialist guidance on management of patients with EBOD and other viral haemorrhagic fevers
+- Comprehensive assessment, rapid diagnosis and safe management within NHS
+- Public health guidance for EBOD contact tracing in UK settings
+- Imported Fever Service (IFS) for risk assessment, testing and clinical advice
+
+HEALTHCARE PROTOCOLS:
+- Healthcare workers suspecting EBOD should refer to VHF assessment algorithm
+- Discuss with local infection services (microbiology, virology, infectious diseases)
+- Infection services can contact Imported Fever Service for expert consultation
+
+IMPORTED CASES:
+- Extremely rare in the UK
+- Robust systems in place for detection and management

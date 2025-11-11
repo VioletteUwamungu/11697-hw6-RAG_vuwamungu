@@ -1,0 +1,38 @@
+Source: CDC Outbreak Information
+
+INTERNATIONAL SPREAD DURING 2014-2016 WEST AFRICA EBOLA EPIDEMIC
+
+ITALY:
+- Cases: 1 (healthcare worker returning from Sierra Leone)
+- Deaths: 0
+- No risk to airline passengers as patient was asymptomatic during flight
+
+MALI:
+- Cases: 8 (from infected traveler from Guinea)
+- Deaths: 6 (75%)
+- Immediate contact monitoring prevented broader outbreak
+
+NIGERIA:
+- Cases: 20 (from infected traveler from Liberia)
+- Deaths: 8 (40%)
+- Rapid response confined outbreak to two cities
+
+SENEGAL:
+- Cases: 1 (infected traveler)
+- Deaths: 0
+- Successful contact monitoring prevented additional cases
+
+SPAIN:
+- Cases: 1 (healthcare worker treating evacuated patient)
+- Deaths: 0
+- First human-to-human transmission outside Africa
+
+UNITED KINGDOM:
+- Cases: 1 (healthcare worker returning from Sierra Leone)
+- Deaths: 0
+- First Ebola case detected in the UK
+
+UNITED STATES:
+- Cases: 4 (including 2 nurses caring for patient)
+- Deaths: 1 (25%)
+- First known transmission of Ebola in the United States

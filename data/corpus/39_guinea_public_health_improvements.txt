@@ -1,0 +1,44 @@
+Source: Resolve to Save Lives - Epidemics That Didn't Happen
+
+GUINEA'S PUBLIC HEALTH SYSTEM IMPROVEMENTS: 2014-2016 VS 2021
+
+COMPARATIVE OUTBREAK STATISTICS:
+2014-2016 Epidemic:
+- Duration: 889 days
+- Cases: 28,616
+- Deaths: 11,310
+- Cost: >$3.6 billion
+- Case fatality ratio: 70%
+
+2021 Outbreak:
+- Duration: 153 days
+- Cases: 23
+- Deaths: 12
+- Cost: <$100 million
+- Case fatality ratio: 52%
+
+KEY IMPROVEMENTS IN HEALTH SECURITY:
+
+Coordination:
+2014: 0 Emergency Operation Centers
+2021: 1 national and 38 district-level EOCs
+
+Staff Capacity:
+2014: Few trained field epidemiologists
+2021: 179 trained field epidemiologists
+
+Laboratory Capacity:
+2014: 0 Ebola testing labs (samples sent to France/Germany, 7-day turnaround)
+2021: National and regional testing (1-day turnaround)
+
+Detection Time:
+2014: 4 months from first case to identification
+2021: 1 month from first case to identification
+
+Border Control:
+2014: Border controls activated after 5 months
+2021: 2.5 million screenings at points of entry
+
+Vaccination:
+2014: Experimental vaccine in clinical trials only
+2021: 11,000 people vaccinated

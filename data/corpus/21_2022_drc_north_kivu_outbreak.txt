@@ -1,0 +1,13 @@
+Source: CDC Outbreak Information
+
+2022 DEMOCRATIC REPUBLIC OF CONGO NORTH KIVU EBOLA OUTBREAK
+
+On August 22, 2022, the Ministry of Health announced an outbreak of Ebola disease in North Kivu Province. This announcement came after a fatal case was discovered in Beni Health Zone, one of the epicenters of DRC's 10th outbreak in 2018-2020.
+
+Outbreak Statistics:
+- Species: Orthoebolavirus zairense
+- Reported number of cases: 1 confirmed
+- Reported number of deaths and percentage of fatal cases: 1 (100%)
+
+Laboratory Confirmation:
+A specimen was collected and tested positive at the Beni Referral Hospital laboratory and later confirmed at the DRC's national laboratory in Goma – the Institut National de la Recherche Biomédicale (INRB). The outbreak was declared over on September 27, 2022, with only one confirmed case.

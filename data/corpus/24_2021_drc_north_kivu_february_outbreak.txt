@@ -1,0 +1,13 @@
+Source: CDC Outbreak Information
+
+2021 DEMOCRATIC REPUBLIC OF CONGO NORTH KIVU FEBRUARY EBOLA OUTBREAK
+
+On February 7, 2021, the Ministry of Health (MOH) in the Democratic Republic of the Congo (DRC) announced that a case of Ebola disease had been confirmed in Biena Health Zone, North Kivu Province. Subsequent cases were reported and confirmed.
+
+Outbreak Statistics:
+- Species: Orthoebolavirus zairense
+- Reported number of cases: 12
+- Reported number of deaths and percentage of fatal cases: 6 (50%)
+
+Historical Context and Viral Analysis:
+North Kivu was previously affected by Ebola during the 2018–2020 Ebola outbreak, the largest in DRC's history, which was declared over on June 25, 2020. Sequencing of samples suggests that cases in this outbreak were linked to cases in the area during the 2018–2020 outbreak and likely resulted from persistent infection in a survivor that led to either a relapse or sexual transmission of the virus. The outbreak was declared over on May 3, 2021.

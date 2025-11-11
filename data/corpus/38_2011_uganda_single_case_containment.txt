@@ -1,0 +1,21 @@
+Source: CDC Outbreak Information
+
+2011 UGANDA SINGLE CASE EBOLA CONTAINMENT SUCCESS
+
+The Uganda Ministry of Health informed the public that a patient with suspected Ebola disease died on May 6, 2011, in the Luwero district.
+
+Outbreak Statistics:
+- Species: Orthoebolavirus sudanense
+- Reported number of cases: 1
+- Reported number of deaths and percentage of fatal cases: 1 (100%)
+
+Diagnostic Advancement:
+Quick diagnosis of Ebola from a blood sample was provided by the newly established CDC Viral Hemorrhagic Fever laboratory at the Uganda Virus Research Institute (UVRI). This represented a significant advancement in Uganda's capacity for rapid Ebola diagnosis within the country.
+
+Key Success Factors for Containment:
+Three critical factors helped stop the spread of the virus and limit the size of this outbreak:
+1) A high suspicion of hemorrhagic fever by clinical staff at the outset
+2) The correct use of personal protective equipment and barrier methods to protect hospital staff
+3) The ability to rapidly confirm infection with an orthoebolavirus through laboratory testing in-country
+
+This outbreak demonstrates how effective surveillance, clinical awareness, and local laboratory capacity can successfully contain Ebola even with a fatal index case.

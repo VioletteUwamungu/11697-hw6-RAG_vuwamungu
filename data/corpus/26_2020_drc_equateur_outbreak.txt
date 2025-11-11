@@ -1,0 +1,18 @@
+Source: CDC Outbreak Information
+
+2020 DEMOCRATIC REPUBLIC OF CONGO EQUATEUR PROVINCE EBOLA OUTBREAK
+
+On June 1, 2020, the DRC government declared a new Ebola outbreak in Mbandaka, Équateur Province of western DRC. International partners, including CDC, provided technical assistance to the DRC government to support response efforts.
+
+Outbreak Statistics:
+- Species: Orthoebolavirus zairense
+- Reported number of cases: 130
+- Reported number of deaths and percentage of fatal cases: 55 (42.3%)
+
+Outbreak Context and Significance:
+This was DRC's 11th Ebola outbreak and distinct from the 10th Ebola outbreak in eastern DRC, which was still ongoing when this one began. This represents one of the rare instances of concurrent Ebola outbreaks occurring in different regions of the same country.
+
+Transmission Analysis:
+Laboratory sequencing suggests that most cases in this outbreak were likely the result of a new spillover event (i.e. a new introduction of the virus into the community from an animal reservoir) followed by person-to-person spread. Sequencing efforts also identified a few cases which appeared to be linked to the prior Équateur Province outbreak in 2018, possibly due to sexual transmission or relapse of a survivor.
+
+The DRC Ministry of Health and WHO announced the outbreak was over on November 18, 2020.

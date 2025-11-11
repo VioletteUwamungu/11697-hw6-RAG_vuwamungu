@@ -1,0 +1,13 @@
+Source: CDC Outbreak Information
+
+2014-2016 WEST AFRICA EBOLA EPIDEMIC OVERVIEW
+
+The West Africa Ebola epidemic was the largest in history. It started with cases of Ebola virus infection in the forested rural region of southeastern Guinea, reported by WHO on March 23, 2014. Soon, cases were discovered in Liberia and Sierra Leone, which border Guinea.
+
+Epidemic Statistics:
+- Species: Orthoebolavirus zairense
+- Reported number of cases: 28,610
+- Reported number of deaths and percentage of fatal cases: 11,308 (39%)
+
+Challenges and Response:
+Identification of cases was difficult because of weak surveillance and fragile public health infrastructure. Poor infection control measures and strained health care systems also contributed to the devastation of this outbreak. By August 2014, WHO declared the situation a Public Health Emergency of International Concern (PHEIC). CDC collaborated with other U.S. government agencies, Ministries of Health of the affected countries, WHO, and national and international partners in the intensive effort to end the epidemic. The outbreak was declared over in June 2016.

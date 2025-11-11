@@ -1,0 +1,13 @@
+Source: CDC Outbreak Information
+
+2021 DEMOCRATIC REPUBLIC OF CONGO NORTH KIVU OCTOBER EBOLA OUTBREAK
+
+On October 8, 2021, the Ministry of Health in DRC announced an outbreak of Ebola disease in Beni Health Zone, North Kivu Province. Subsequent cases were confirmed in the same health zone and three probable cases were retrospectively identified from September 2021.
+
+Outbreak Statistics:
+- Species: Orthoebolavirus zairense
+- Reported number of cases: 11
+- Reported number of deaths and percentage of fatal cases: 9 (82%)
+
+Epidemiological Findings:
+Sequencing data showed a link to the 2018-2020 outbreak in the same region, suggesting this outbreak was likely caused by a persistent infection in an Ebola survivor. This outbreak, the 13th Ebola disease outbreak in DRC, was declared officially over on December 16, 2021, 42 days after the last confirmed patient was released from treatment.

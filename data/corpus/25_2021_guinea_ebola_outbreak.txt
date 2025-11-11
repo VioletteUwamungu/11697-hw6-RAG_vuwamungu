@@ -1,0 +1,13 @@
+Source: CDC Outbreak Information
+
+2021 GUINEA EBOLA OUTBREAK RESURGENCE
+
+On February 14, 2021, the Ministry of Health (MOH) in Guinea announced that cases of Ebola disease had been confirmed in N'Zérékoré Prefecture, a forested rural region in southeast Guinea.
+
+Outbreak Statistics:
+- Species: Orthoebolavirus zairense
+- Reported number of cases: 23
+- Reported number of deaths and percentage of fatal cases: 12 (52.2%)
+
+Significance and Viral Sequencing:
+These are the first cases of Ebola disease confirmed in Guinea since the 2014–2016 West Africa outbreak, the largest in history, was declared over. Sequencing of samples from the outbreak was conducted and compared to sequences from cases during the 2014–2016 West Africa outbreak. While researchers cannot definitively determine the cause of the outbreak, findings strongly support the conclusion that the outbreak was likely caused by a persistent source of infection (i.e. a survivor) and not a new introduction of the virus from the animal reservoir. The outbreak was declared over on June 19, 2021.

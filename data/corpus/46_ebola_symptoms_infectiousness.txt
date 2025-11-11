@@ -1,0 +1,37 @@
+Source: UK Government Health Security Agency
+
+EBOLA SYMPTOMS AND INFECTIOUSNESS TIMELINE
+
+INCUBATION PERIOD:
+- Range: 2 to 21 days
+- Average: 8 to 10 days
+
+INITIAL SYMPTOMS (Sudden onset):
+- Fever
+- Headache
+- Fatigue
+- Muscle pain
+- Sore throat
+
+PROGRESSIVE SYMPTOMS (After few days):
+- Nausea
+- Diarrhoea
+- Vomiting
+- Rash
+- Cough
+- Shortness of breath
+- Red eyes
+- Hiccups
+- Impaired kidney and liver function
+- Internal and external bleeding
+
+FATALITY RATES:
+- Range: 25% to 90% of clinically ill cases
+- Depends on virus species, patient's age and other factors
+
+INFECTIOUSNESS TIMELINE:
+- No symptoms or early symptoms (fever): Very low virus levels, very low risk to others
+- Symptomatic phase (diarrhoea, vomiting): All body fluids infectious, particularly blood, faeces, vomit
+- Peak infectiousness: Patients unlikely to be well enough to move or interact socially
+- Greatest risk: People involved in patient care
+- Late stage: Skin contamination likely due to hygiene challenges

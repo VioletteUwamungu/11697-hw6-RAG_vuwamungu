@@ -1,0 +1,13 @@
+Source: CDC Outbreak Information
+
+NIGERIA'S SUCCESSFUL EBOLA CONTAINMENT DURING WEST AFRICA EPIDEMIC
+
+During the West Africa Ebola epidemic, an infected person traveling from Monrovia, Liberia brought the Ebola virus into Lagos, Nigeria. Unprotected responders were subsequently infected.
+
+Outbreak Statistics:
+- Species: Orthoebolavirus zairense
+- Reported number of cases: 20
+- Reported number of deaths and percentage of fatal cases: 8 (40%)
+
+Emergency Response Success:
+Fearing a rapid spread within Africa's most populated city, emergency response efforts focused on quickly establishing an Ebola Treatment Unit, training caregivers, and identifying all contacts for each case of Ebola disease. As a result of this rapid response, the outbreak was confined to two cities, and additional spread of the Ebola virus through Nigeria and into other areas in Africa was prevented.

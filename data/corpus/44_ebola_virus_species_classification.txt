@@ -1,0 +1,31 @@
+Source: UK Government Health Security Agency
+
+EBOLA VIRUS SPECIES AND CLASSIFICATION
+
+Ebola disease (EBOD) is a severe disease caused by orthoebolaviruses, members of the filoviridae family, which occurs in humans and other primates. The disease was identified in 1976, in almost simultaneous outbreaks in Zaire (now the Democratic Republic of the Congo (DRC)) and Sudan (now South Sudan).
+
+FOUR SPECIES KNOWN TO CAUSE DISEASE IN HUMANS:
+
+1. Ebola virus disease (EVD): caused by Ebola (Zaire) virus (orthoebolavirus zairense, EBOV)
+2. Sudan virus disease (SVD): caused by Sudan virus (orthoebolavirus sudanense, SUDV)
+3. Bundibugyo virus disease (BVD): caused by Bundibugyo virus (orthoebolavirus bundibugyoense, BDBV)
+4. Tai Forest (formerly Ivory Coast) virus (orthoebolavirus taiense, TAFV)
+
+ADDITIONAL SPECIES:
+
+Reston virus (orthoebolavirus restonense, RESTV):
+- First detected in 1989 in Reston, Virginia (US) in monkeys imported from the Philippines
+- Caused severe illness in non-human primates
+- Several research workers became infected but did not become ill
+- Isolated from sick pigs in the Philippines in 2008
+- Animal facility workers developed antibodies but no symptoms
+
+Bombali virus (orthoebolavirus bombaliense, BOMV):
+- Discovered in bats in Sierra Leone in 2018
+- Not yet known if pathogenic to humans
+
+HISTORICAL PATTERN:
+- Between 1979 and 1994: no human cases or outbreaks detected
+- Since 1994: outbreaks recognized with increasing frequency
+- Until 2014: outbreaks primarily in remote villages near tropical rainforests
+- 2014: First West Africa outbreak with urban transmission

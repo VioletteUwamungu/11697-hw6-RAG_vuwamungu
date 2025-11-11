@@ -1,0 +1,18 @@
+Source: CDC Outbreak Information
+
+2017 DEMOCRATIC REPUBLIC OF CONGO LIKATI HEALTH ZONE EBOLA OUTBREAK
+
+On May 11, 2017, the Ministry of Public Health of the Democratic Republic of the Congo notified international public health agencies of a cluster of suspected cases of Ebola Disease in the Likati health zone of the province of Bas Uélé. The first report mentioned eight suspected cases, including two deaths, with a third death reported on May 12.
+
+Outbreak Statistics:
+- Species: Orthoebolavirus zairense
+- Reported number of cases: 8
+- Reported number of deaths and percentage of fatal cases: 4 (50%)
+
+Laboratory Confirmation:
+Testing of samples was conducted by the Institut National de Recherche Biomedicale (INRB) in Kinshasa, with two samples testing positive for the Ebola virus.
+
+International Response and Logistical Challenges:
+Teams from international agencies, including CDC, WHO, MSF (Doctors without Borders), and others, supported the Ministry of Public Health's epidemiologic, diagnostic, clinical, and communications efforts to respond to the outbreak. The response faced challenging logistical obstacles, including the remoteness of the area and limited services. Mobile diagnostic laboratories provided testing of samples in the affected areas.
+
+The outbreak was declared over by WHO on July 2, 2017, following a period of 42 days since the second negative laboratory diagnostic test of the last confirmed patient.
