@@ -1,0 +1,88 @@
+# .gitignore
+
+# Virtual Environment
+rag_env/
+venv/
+env/
+.venv/
+ENV/
+
+# API Keys and Secrets
+.env
+.env.local
+.env.production
+secrets.ini
+config.ini
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Output directories (optional - you might want to keep some outputs)
+output/prediction/*
+!output/prediction/.gitkeep
+output/evaluation/*
+!output/evaluation/.gitkeep
+
+# Large model files (if you download open-weight models)
+models/
+*.bin
+*.safetensors
+*.h5
+*.pkl
+*.joblib
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Dataset files (if they're large)
+data/corpus/*.pdf
+data/corpus/*.docx
+!data/corpus/*.txt  # Keep your text files
