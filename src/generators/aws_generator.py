@@ -10,19 +10,19 @@ class AWSGenerator:
     def generate(self, question: str, context: List[Tuple[str, float]]) -> str:
         """Generate answer using AWS Bedrock with retrieved context"""
         if not context:
-            return "No relevant information found in the documents to answer this question."
+            return "No relevant information found in the documents."
         
         # Combine context chunks
         context_text = "\n\n".join([f"Document {i+1}: {doc}" for i, (doc, score) in enumerate(context)])
         
-        prompt = f"""Human: Based ONLY on the following retrieved documents about the 2014-2016 Ebola outbreak, answer the question. If the documents don't contain the answer, say so.
+        prompt = f"""Human: Based ONLY on the following retrieved documents, provide a direct, concise answer to the question. If the information is found, state the answer clearly. If not found, say "Information not found in documents."
 
 Retrieved Documents:
 {context_text}
 
 Question: {question}
 
-Answer based ONLY on the provided documents:
+Provide only the factual answer without introductory phrases:
 
 Assistant: """
         
@@ -31,13 +31,13 @@ Assistant: """
                 modelId=self.model_id,
                 body=json.dumps({
                     "anthropic_version": "bedrock-2023-05-31",
-                    "max_tokens": 1000,
+                    "max_tokens": 500,
                     "temperature": 0.1,
                     "messages": [{"role": "user", "content": prompt}]
                 })
             )
             response_body = json.loads(response['body'].read())
-            return response_body['content'][0]['text']
+            return response_body['content'][0]['text'].strip()
         except Exception as e:
             print(f"Error generating with AWS: {e}")
-            return f"Error generating answer: {str(e)}"
+            return f"Error: {str(e)}"

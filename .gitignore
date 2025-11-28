@@ -59,12 +59,6 @@ MANIFEST
 ehthumbs.db
 Thumbs.db
 
-# Output directories (optional - you might want to keep some outputs)
-output/prediction/*
-!output/prediction/.gitkeep
-output/evaluation/*
-!output/evaluation/.gitkeep
-
 # Large model files (if you download open-weight models)
 models/
 *.bin
@@ -81,8 +75,3 @@ logs/
 *.tmp
 *.temp
 .cache/
-
-# Dataset files (if they're large)
-data/corpus/*.pdf
-data/corpus/*.docx
-!data/corpus/*.txt  # Keep your text files

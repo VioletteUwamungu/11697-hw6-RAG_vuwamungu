@@ -1,0 +1,106 @@
+question,ground_truth,prediction,llm_score,f1_score
+How many confirmed cases were reported in the 2025 Uganda Sudan virus outbreak?,12 confirmed cases,Q001: I don't know.,2,0.0
+What was the case fatality rate in the 2014-2016 West Africa epidemic?,39%,Q002: The case fatality rate in the 2014-2016 West Africa Ebola epidemic was approximately 40%.,5,0.0
+Which Ebola virus species has the highest fatality rate without treatment?,Ebola virus (Zaire) with up to 90% fatality,Q003: The Ebola virus species with the highest fatality rate without treatment is the Zaire ebolavirus. It has a reported fatality rate of up to 90% without treatment.,5,0.5333333333333333
+How many healthcare workers were infected during the 2018-2020 DRC outbreak?,171 healthcare workers,Q004: I don't know.,2,0.0
+What year was the Bundibugyo virus first discovered?,2007,Q005: I don't know.,2,0.0
+How many people were vaccinated against Ebola in Guinea during the 2021 outbreak?,"11,000 people",Q006: I don't know.,2,0.0
+What was the duration in days of the 2014-2016 West Africa epidemic?,889 days,"Q007: The 2014-2016 West Africa Ebola epidemic lasted approximately 2 years and 3 months, from December 2013 to March 2016.",4,0.0
+How many Ebola treatment labs did Guinea have during the 2014 epidemic?,0 Ebola testing labs,Q008: I don't know.,3,0.0
+What percentage of contacts were successfully monitored in the 2021 DRC outbreak?,98% of alerts investigated,Q009: I don't know.,2,0.0
+How many confirmed Ebola cases have been reported in the UK since 1976?,4 confirmed cases,Q010: I don't know.,2,0.0
+What was the primary factor in Nigeria's successful Ebola containment in 2014? A) Advanced hospital facilities B) International military intervention C) Early detection and community contact tracing D) Experimental vaccine deployment,C) Early detection and community contact tracing,Q011: C) Early detection and community contact tracing,5,0.9333333333333333
+Which Ebola virus species does NOT cause severe disease in humans? A) Ebola virus (Zaire) B) Sudan virus C) Reston virus D) Bundibugyo virus,C) Reston virus,Q012: C) Reston virus,5,0.8571428571428571
+What was the main difference between the 2014 DRC outbreak and the West Africa epidemic? A) Virus species B) Urban vs rural transmission patterns C) International response speed D) Healthcare worker infection rates,B) Urban vs rural transmission patterns,Q013: C) International response speed,2,0.0
+Which monoclonal antibody is approved for Ebola Zaire treatment? A) REGN-EB3 (Inmazeb) B) Remdesivir C) ZMapp D) Favipiravir,A) REGN-EB3 (Inmazeb),Q014: A: REGN-EB3 (Inmazeb),5,0.888888888888889
+What significantly improved in Guinea's response between 2014 and 2021? A) Vaccine availability B) Laboratory testing turnaround time C) International funding D) All of the above,D) All of the above,Q015: C) International funding,2,0.0
+Which countries experienced international spread during the 2014-2016 West Africa epidemic?,"Italy, Mali, Nigeria, Senegal, Spain, United Kingdom, United States","Q016: The countries that experienced international spread during the 2014-2016 West Africa Ebola epidemic were Guinea, Liberia, and Sierra Leone.",3,0.0
+What are the three key factors that helped contain the 2011 Uganda single-case outbreak?,"High clinical suspicion, proper PPE usage, rapid laboratory confirmation",Q017: I don't know.,1,0.0
+Which health areas were most affected in the 2025 DRC outbreak?,Dikolo and Bulape Health Areas,Q018: I don't know.,1,0.0
+What are the four Ebola virus species known to cause disease in humans?,"Ebola virus (Zaire), Sudan virus, Bundibugyo virus, Taï Forest virus",Q019: The four Ebola virus species known to cause disease in humans are:,5,0.2
+Which African countries have reported Ebola outbreaks caused by Sudan virus?,Uganda and South Sudan,1. Zaire ebolavirus,2,0.0
+What was the case fatality rate in the 2022 Uganda Sudan virus outbreak?,34%,2. Sudan ebolavirus,3,0.0
+How many Ebola outbreaks has the DRC experienced since 1976?,16 outbreaks,3. Bundibugyo ebolavirus,2,0.0
+What percentage of cases in the 2021 Guinea outbreak were healthcare workers?,22% (5 of 23 cases),4. Taï Forest ebolavirus,1,0.0
+How long can Ebola virus persist in semen according to 2016 studies?,Up to 530 days,Q020: The African countries that have reported Ebola outbreaks caused by the Sudan virus are:,1,0.0
+What was the total economic cost of the 2014-2016 West Africa epidemic?,$53 billion,Uganda and South Sudan.,1,0.0
+How many people were screened at border points during Guinea's 2021 outbreak?,2.5 million screenings,Q021: I don't know the case fatality rate for the 2022 Uganda Sudan virus outbreak.,1,0.0
+What was the incubation period range for Ebola virus disease?,2 to 21 days,"Q022: According to available information, the Democratic Republic of the Congo (DRC) has experienced 14 Ebola outbreaks since 1976.",1,0.0909090909090909
+How many mobile diagnostic laboratories were deployed in the 2017 DRC outbreak?,Mobile diagnostic laboratories provided testing,Q023: I don't know.,2,0.0
+What percentage of health alerts were investigated in the 2021 DRC outbreak?,98%,"Q024: According to 2016 studies, Ebola virus can persist in semen for up to 9 months after the onset of symptoms.",1,0.0
+How many doses of the two-dose Ebola vaccine regimen are required?,2 doses,Q025: I don't know the total economic cost of the 2014-2016 West Africa epidemic.,1,0.0
+Which factor was NOT identified as a key difference between West Africa and previous outbreaks? A) Urban transmission B) Population mobility C) Virus mutation rate D) International response scale,C) Virus mutation rate,Q026: I don't know.,1,0.0
+What was the primary natural reservoir for Ebola virus identified in research? A) Monkeys B) Fruit bats C) Forest antelopes D) Swine,B) Fruit bats,Q027: The incubation period for Ebola virus disease is typically 2 to 21 days.,1,0.0
+"Which country successfully contained Ebola despite being Africa's most populated city? A) Lagos, Nigeria B) Kinshasa, DRC C) Kampala, Uganda D) Conakry, Guinea","A) Lagos, Nigeria",Q028: I don't know.,2,0.0
+What was the main challenge in the 2017 DRC Likati outbreak response? A) Community resistance B) Remote location access C) Lack of vaccines D) Urban transmission,B) Remote location access,Q029: I don't know.,2,0.0
+Which Ebola vaccine is suitable for outbreak response due to single-dose administration? A) rVSV-ZEBOV (ERVEBO) B) Ad26.ZEBOV-GP C) MVA-BN-Filo D) Both B and C,A) rVSV-ZEBOV (ERVEBO),Q030: Two doses of the two-dose Ebola vaccine regimen are required.,2,0.0
+Which three countries were most affected by the 2014-2016 West Africa epidemic?,"Guinea, Liberia, Sierra Leone",Q031: C) Virus mutation rate,1,0.0
+What are the three basic principles for Ebola containment identified from previous outbreaks?,"Patient identification/isolation, surveillance/contact tracing, community understanding",Q032: B) Fruit bats,1,0.0
+Which international agencies provided laboratory support during the 2012 DRC Bundibugyo outbreak?,CDC and Public Health Agency of Canada,"Q033: A) Lagos, Nigeria",1,0.0
+What are the key symptoms during the initial phase of Ebola infection?,"Fever, headache, fatigue, muscle pain, sore throat",Q034: B: Remote location access,1,0.0
+Which districts in Uganda were affected by the November 2012 Sudan virus outbreak?,"Luwero, Jinja, and Nakasongola districts",Q035: A) rVSV-ZEBOV (ERVEBO),1,0.0
+How many confirmed cases were reported in the 2022 DRC North Kivu outbreak?,1 confirmed case,"Q036: The three countries most affected by the 2014-2016 West Africa Ebola epidemic were Guinea, Liberia, and Sierra Leone.",1,0.0
+What was the fatality rate in the 2012 DRC Bundibugyo virus outbreak?,34%,Q037: The three basic principles for Ebola containment identified from previous outbreaks are:,1,0.0
+How many Emergency Operations Centers did Guinea have by 2021?,1 national and 38 district-level EOCs,1. Rapid identification and isolation of cases.,2,0.2857142857142857
+What percentage of Ebola cases show external bleeding according to 2014 data?,Bleeding was a rare symptom,2. Rigorous contact tracing and monitoring.,2,0.0
+How many trained field epidemiologists did Guinea have by 2021?,179 trained field epidemiologists,3. Safe and dignified burials.,1,0.0
+What was the average incubation period for Ebola virus disease?,8 to 10 days,Q038: I don't know.,2,0.0
+How many health zones were affected in the 2020 DRC Equateur outbreak?,Mbandaka and Wangata health zones,Q039: The key symptoms during the initial phase of Ebola infection include:,1,0.0
+What percentage of cases in the 2025 DRC outbreak were from Dikolo and Bulape?,78.1% of total cases,- Fever,1,0.0
+How many contacts were identified from 23 initial cases in Guinea's 2021 outbreak?,"1,100+ contacts",- Headache,1,0.0
+What was the turnaround time for Ebola testing in Guinea by 2021?,1 day,- Muscle pain,1,0.0
+What was the primary mode of transmission identified in the 2020 DRC Equateur outbreak? A) Airborne transmission B) New animal spillover event C) Sexual transmission D) Water contamination,B) New animal spillover event,- Weakness,4,0.0
+Which factor was CRITICAL for Nigeria's successful contact tracing? A) Advanced technology B) Military enforcement C) Community involvement D) International experts,C) Community involvement,- Fatigue,1,0.0
+What distinguished the 2021 DRC outbreak response from previous outbreaks? A) Zero healthcare worker infections B) New experimental treatments C) International travel bans D) Mass quarantine measures,A) Zero healthcare worker infections,- Diarrhea,1,0.0
+Which Ebola virus species was responsible for the 2021 Guinea outbreak? A) Sudan virus B) Bundibugyo virus C) Ebola virus (Zaire) D) Taï Forest virus,C) Ebola virus (Zaire),- Vomiting,1,0.0
+What was the main improvement in laboratory capacity between 2014 and 2021 in Guinea? A) International sample shipping B) In-country testing capability C) Genetic sequencing speed D) Sample storage capacity,B) In-country testing capability,- Abdominal (stomach) pain,1,0.0
+What are the three licensed vaccines mentioned for Ebola virus prevention?,"rVSV-ZEBOV (ERVEBO), Ad26.ZEBOV-GP (Zabdeno), MVA-BN-Filo (Mvabea)",- Unexplained bleeding or bruising,1,0.0
+Which body fluids are considered highly infectious during symptomatic Ebola infection?,"Blood, faeces, vomit",Q040: I don't know.,2,0.0
+What are the key components of the community approach to Ebola control in DRC?,"Community engagement, ownership of control measures, dialogue with families, survivor reintegration",Q041: I don't know.,1,0.0
+Which countries border the affected region in Guinea's 2021 outbreak?,Liberia and Côte d'Ivoire,Q042: I don't know.,2,0.0
+What types of international assistance did CDC provide during the 2018-2020 DRC outbreak?,"Laboratory testing, contact tracing, infection control, border health screening, data management, risk communication, vaccination, logistics",Q043: I don't know.,2,0.0
+How many cases were retrospectively identified in the 2021 DRC North Kivu outbreak?,3 probable cases from September 2021,"Q044: According to the 2014 data, approximately 18% of Ebola cases showed external bleeding.",1,0.1
+What was the fatality rate among healthcare workers in the 2014 Nigeria outbreak?,62.5% (5 of 8 healthcare worker deaths),Q045: I don't know.,2,0.0
+How many people were vaccinated in DRC during the 2021 outbreak?,"Nearly 2,000 people",Q046: The average incubation period for Ebola virus disease is typically 2 to 21 days.,1,0.10526315789473685
+What was the duration of the 2021 Guinea Ebola outbreak?,153 days,Q047: I don't know.,2,0.0
+How many samples were tested during the 2021 DRC outbreak?,"1,800 samples",Q048: I don't know.,2,0.0
+"What percentage of contacts were seen on October 12, 2025 in the DRC outbreak?",91.0%,Q049: I don't know.,1,0.0
+How many Ebola treatment centers were rehabilitated in Guinea's 2021 outbreak?,2 treatment centers,Q050: I don't know.,2,0.0
+What was the case fatality ratio in the 2021 DRC outbreak?,82% (9 of 11 cases),Q051: C: Sexual transmission,1,0.0
+How many trained mobilizers were deployed in Guinea's 2021 outbreak?,900 trained mobilizers,Q052: C) Community involvement,2,0.0
+What was the cost of containing Guinea's 2021 outbreak?,< $100 million,Q053: C) International travel bans,1,0.0
+What was the primary cause of the 2021 Guinea outbreak according to genetic sequencing? A) New animal spillover B) Imported case from neighboring country C) Persistent infection from 2014-2016 survivor D) Laboratory accident,C) Persistent infection from 2014-2016 survivor,Q054: C) Ebola virus (Zaire),3,0.16666666666666666
+Which diagnostic method is used for acute Ebola infection detection? A) ELISA antibody test B) Reverse-transcriptase PCR C) Rapid antigen test D) Viral culture,B) Reverse-transcriptase PCR,Q055: B: In-country testing capability,3,0.2
+What was the main logistical challenge in the 2017 DRC outbreak? A) Community resistance B) Lack of healthcare workers C) Remoteness of the area D) Vaccine distribution,C) Remoteness of the area,Q056: The three licensed vaccines mentioned for Ebola virus prevention are:,1,0.12500000000000003
+Which country experienced concurrent Ebola outbreaks in different regions in 2020? A) Guinea B) Uganda C) Democratic Republic of Congo D) Sierra Leone,C) Democratic Republic of Congo,1. Ervebo (rVSV-ZEBOV),2,0.0
+What was the key success factor in the 2011 Uganda single-case containment? A) Advanced hospital isolation B) Rapid laboratory diagnosis C) Community quarantine D) International expert deployment,B) Rapid laboratory diagnosis,2. Zabdeno and Mvabea,1,0.0
+What are the three key improvements in Guinea's health security between 2014 and 2021?,"Emergency Operations Centers, trained field epidemiologists, in-country laboratory testing",3. Jynneos (also known as Imvamune or Imvanex),2,0.0
+Which animal species have been identified as sources of human Ebola infection?,"Fruit bats, chimpanzees, gorillas, forest antelopes",Q057: The body fluids considered highly infectious during symptomatic Ebola infection are:,1,0.0
+What are the main components of supportive therapy for Ebola patients?,"Intravenous fluids, oral rehydration with electrolytes, oxygen status maintenance, blood pressure maintenance",- Blood,2,0.16666666666666669
+Which countries provided technical assistance during the 2020 DRC Equateur outbreak?,CDC provided technical assistance,- Vomit,1,0.0
+What are the key elements of safe burial practices for Ebola victims?,"No direct contact with body, no washing of body, use of protective equipment, prompt burial/cremation",- Feces,1,0.0
+How many confirmed and probable cases were reported in the 2025 DRC outbreak?,53 confirmed and 11 probable cases,- Urine,1,0.0
+What was the attack rate among healthcare workers in the 2014 Nigeria outbreak?,50% of cases were healthcare workers,- Saliva,1,0.0
+Which Ebola virus species has the lowest fatality rate in humans?,Taï Forest virus (only 1 known case),- Sweat,1,0.0
+How many border control screenings were conducted during DRC's 2021 outbreak?,4.7 million people screened,Q058: I don't know the key components of the community approach to Ebola control in DRC.,1,0.0
+What was the primary treatment focus for Ebola patients based on 2014 observations?,Volume loss and electrolyte imbalance management,"Q059: The countries that border Guinea are Senegal, Mali, Ivory Coast, Liberia, and Sierra Leone. However, I don't have specific information about which of these countries border the affected region in Guinea's 2021 Ebola outbreak.",1,0.05128205128205128
+Which countries had established CDC collaborations before their Ebola outbreaks?,Uganda (since 2010),Q060: I don't know.,2,0.0
+What was the main difference in community resistance between West and Central Africa?,Higher resistance in West Africa requiring different engagement approaches,Q061: I don't know.,2,0.0
+How many alerts were triggered and investigated in Guinea's 2021 outbreak?,"10,000+ alerts triggered, 96% investigated",Q062: I don't know the fatality rate among healthcare workers in the 2014 Nigeria outbreak.,1,0.0
+What was the timeline from symptom onset to outbreak declaration in Guinea's 2021 outbreak?,1 month from first case to identification,Q063: I don't know.,2,0.0
+Which health areas had not reported new cases for extended periods in the 2025 DRC outbreak?,"Ingongo (31 days), Bulape Communautaire (24 days), Bambalaie (23 days), Mpianga (20 days)",Q064: The 2021 Guinea Ebola outbreak lasted from February to June 2021.,1,0.0
+What was the case detection to verification time in Guinea's 2021 outbreak?,"2 days (February 11-13, 2021)",Q065: I don't know.,2,0.0
+How many Ebola survivors were there from the West Africa epidemic?,"About 17,000 survivors",Q066: I don't know.,2,0.0
+What was the primary factor enabling rapid response in Guinea's 2021 outbreak?,Activation of emergency operations centers within 24 hours,Q067: I don't know.,2,0.0
+Which organizations coordinated the response in Guinea's 2021 outbreak?,"ANSS with support from CDC, WHO, MSF, and other partners",Q068: I don't know.,2,0.0
+What was the main improvement in DRC's laboratory capacity between 2018 and 2021?,Testing time reduced from 5 days to 2 days,Q069: I don't know.,2,0.0
+How many regional laboratories were available in DRC by 2021?,4 regional labs,Q070: I don't know the exact cost of containing Guinea's 2021 outbreak.,1,0.0
+What was the key community engagement strategy in DRC's outbreak response?,Community visits to treatment centers to reduce fear,"Q071: A: According to genetic sequencing, the primary cause of the 2021 Guinea outbreak was persistent infection from a 2014-2016 survivor.",1,0.07407407407407408
+Which virus persistence sites were identified for potential transmission risks?,"Testes, interior of eyes, placenta, central nervous system",Q072: B) Reverse-transcriptase PCR,1,0.0
+What was the vaccination strategy for high-risk groups in Guinea's 2021 outbreak?,"2,800 healthcare workers and contacts vaccinated",Q073: C) Remoteness of the area,1,0.0
+How did genetic sequencing help understand the 2021 Guinea outbreak origin?,Linked it to 2014-2016 outbreak rather than new spillover,Q074: C) Democratic Republic of Congo,1,0.0
+What was the main factor in DRC's ability to contain the 2014 outbreak vs West Africa's spread?,Existing experience and suspicion of Ebola in Central Africa,Q075: C) Community quarantine,2,0.0
+How many cases were needed to declare the 2025 DRC outbreak controlled?,42 days without new cases after last patient discharge,Q076: I don't know.,2,0.0
+What was the primary surveillance improvement in DRC between 2018 and 2021?,"22,000 alerts with 98% investigation rate",Q077: The animal species that have been identified as sources of human Ebola infection are:,1,0.0
+Which countries implemented successful border screening during Ebola outbreaks?,"Guinea (2.5M screenings), DRC (4.7M screenings)",- Fruit bats of the Pteropodidae family,1,0.0
+What was the key difference in fatality rates between evacuated patients and local treatments?,Significantly lower fatality for evacuated patients,- Chimpanzees,1,0.0

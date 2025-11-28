@@ -157,8 +157,10 @@ def main():
     # Save predictions using absolute path
     output_file = os.path.join(output_dir, "prediction", f"{args.retriever}.{args.generator}.tsv")
     with open(output_file, 'w', encoding='utf-8') as f:
-        for pred in predictions:
-            f.write(f"{pred}\n")
+        for i, pred in enumerate(predictions):
+            # Format as Q001: answer, Q002: answer, etc.
+            question_id = f"Q{str(i+1).zfill(3)}"
+            f.write(f"{question_id}: {pred}\n")
     
     print(f"Predictions saved to {output_file}")
     
