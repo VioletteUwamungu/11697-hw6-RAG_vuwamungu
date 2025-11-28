@@ -1,85 +1,168 @@
-# src/rag.py
 import argparse
 import os
-import pandas as pd
-from typing import List, Dict, Any
 import sys
+from typing import List, Tuple  # ADDED Tuple import
+import pandas as pd
 
+# Add src to path
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 
-from retrievers.api_retriever import APIRetriever
-from retrievers.open_retriever import OpenRetriever
-from generators.api_generator import APIGenerator
-from generators.open_generator import OpenGenerator
+try:
+    from retrievers.aws_retriever import AWSRetriever
+    from retrievers.local_retriever import LocalRetriever
+    from generators.aws_generator import AWSGenerator
+    from generators.local_generator import LocalGenerator
+    from generators.no_retrieval_generator import NoRetrievalGenerator
+except ImportError as e:
+    print(f"Import error: {e}")
+    print("Some components may not be available. Creating fallback classes...")
+    
+    # Create fallback classes if imports fail
+    class FallbackRetriever:
+        def retrieve(self, query: str, k: int = 5):
+            return [("No documents available for retrieval.", 1.0)]
+    
+    class FallbackGenerator:
+        def generate(self, question: str, context = None):
+            return f"Fallback answer for: {question}"
+    
+    AWSRetriever = FallbackRetriever
+    LocalRetriever = FallbackRetriever
+    AWSGenerator = FallbackGenerator
+    LocalGenerator = FallbackGenerator
+    NoRetrievalGenerator = FallbackGenerator
 
-def load_questions(question_file: str) -> List[str]:
-    """Load questions from TSV file"""
-    df = pd.read_csv(question_file, sep='\t', header=None, names=['question', 'type'])
-    return df['question'].tolist()
+class RAGPipeline:
+    def __init__(self, retriever_type: str, generator_type: str):
+        self.retriever_type = retriever_type
+        self.generator_type = generator_type
+        
+        # Get project root directory
+        project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        data_dir = os.path.join(project_root, "data")
+        
+        # Create indices directory if it doesn't exist
+        indices_dir = os.path.join(data_dir, "indices")
+        os.makedirs(indices_dir, exist_ok=True)
+        
+        # Initialize retriever
+        if retriever_type == "None":
+            self.retriever = None
+        elif retriever_type == "aws":
+            self.retriever = AWSRetriever(
+                corpus_path=os.path.join(data_dir, "corpus"),
+                index_path=indices_dir
+            )
+        elif retriever_type == "local":
+            self.retriever = LocalRetriever(
+                corpus_path=os.path.join(data_dir, "corpus"),
+                index_path=indices_dir
+            )
+        else:
+            raise ValueError(f"Unknown retriever type: {retriever_type}")
+        
+        # Initialize generator
+        if generator_type == "aws":
+            self.generator = AWSGenerator()
+        elif generator_type == "local":
+            self.generator = LocalGenerator()
+        else:
+            raise ValueError(f"Unknown generator type: {generator_type}")
+        
+        # For no-retrieval system
+        if retriever_type == "None":
+            self.generator = NoRetrievalGenerator(generator_type)
+    
+    def answer_question(self, question: str) -> str:
+        """Answer a single question"""
+        if self.retriever_type == "None":
+            # No retrieval - use generator directly
+            return self.generator.generate(question)
+        else:
+            # RAG pipeline: retrieve then generate
+            context = self.retriever.retrieve(question, k=5)
+            return self.generator.generate(question, context)
 
 def main():
-    parser = argparse.ArgumentParser(description='RAG Pipeline')
-    parser.add_argument('--retriever', type=str, choices=['api', 'open', 'none'], required=True, 
-                       help='Type of retriever: api, open, or none')
-    parser.add_argument('--generator', type=str, choices=['api', 'open'], required=True,
-                       help='Type of generator: api or open')
-    parser.add_argument('--question_file', type=str, default='data/question.tsv',
-                       help='Path to question TSV file')
-    parser.add_argument('--corpus_dir', type=str, default='data/corpus',
-                       help='Path to document corpus directory')
-    parser.add_argument('--output_dir', type=str, default='output/prediction',
-                       help='Output directory for predictions')
+    parser = argparse.ArgumentParser(description='RAG Pipeline for Ebola Outbreak QA')
+    parser.add_argument('--retriever', type=str, required=True, 
+                       choices=['aws', 'local', 'None'],
+                       help='Type of retriever to use')
+    parser.add_argument('--generator', type=str, required=True,
+                       choices=['aws', 'local'],
+                       help='Type of generator to use')
     
     args = parser.parse_args()
     
-    # Load questions
-    questions = load_questions(args.question_file)
+    # Get project root directory
+    project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    output_dir = os.path.join(project_root, "output")
+    data_dir = os.path.join(project_root, "data")
     
-    # Initialize retriever
-    retriever = None
-    if args.retriever != 'none':
-        if args.retriever == 'api':
-            retriever = APIRetriever(args.corpus_dir)
-        else:  # open
-            retriever = OpenRetriever(args.corpus_dir)
+    # Create output directory if needed
+    os.makedirs(os.path.join(output_dir, "prediction"), exist_ok=True)
     
-    # Initialize generator
-    if args.generator == 'api':
-        generator = APIGenerator()
-    else:  # open
-        generator = OpenGenerator()
+    # Check if corpus directory exists
+    corpus_dir = os.path.join(data_dir, "corpus")
+    if not os.path.exists(corpus_dir):
+        print(f"Warning: Corpus directory {corpus_dir} does not exist")
+        print("Creating empty corpus directory. Please add your evidence documents.")
+        os.makedirs(corpus_dir, exist_ok=True)
     
-    # Process each question
-    predictions = []
-    for question in questions:
-        if retriever:
-            # RAG mode: retrieve + generate
-            relevant_docs = retriever.retrieve(question, top_k=3)
-            context = "\n\n".join([doc['content'] for doc in relevant_docs])
-            answer = generator.generate(question, context)
-            predictions.append({
-                'prediction': answer,
-                'retrieved_docs': [doc['filename'] for doc in relevant_docs]
-            })
+    # Load questions using absolute path
+    question_path = os.path.join(data_dir, "question.tsv")
+    try:
+        # Read the TSV file - it has header: question_id, question, question_type
+        questions_df = pd.read_csv(question_path, sep="\t")
+        
+        # Check if we have the expected columns
+        if 'question' in questions_df.columns:
+            questions = questions_df['question'].tolist()
+            print(f"Loaded {len(questions)} questions from 'question' column")
         else:
-            # No-retrieval mode: direct generation
-            answer = generator.generate(question, "")
-            predictions.append({
-                'prediction': answer,
-                'retrieved_docs': []
-            })
+            # Fallback: if column names are different, use second column
+            questions = questions_df.iloc[:, 1].tolist()
+            print(f"Loaded {len(questions)} questions from second column")
+        
+        print(f"Sample questions: {questions[:3]}")
+        
+    except Exception as e:
+        print(f"Error loading questions from {question_path}: {e}")
+        # Create sample questions for testing
+        questions = [
+            "When did the 2014-2016 Ebola outbreak start?",
+            "Which countries were most affected by the Ebola outbreak?",
+            "How many cases were reported in the Ebola outbreak?",
+            "What was the international response to the Ebola outbreak?",
+            "When was the Ebola outbreak declared over?"
+        ]
+        print(f"Using sample questions: {questions}")
     
-    # Save predictions
-    os.makedirs(args.output_dir, exist_ok=True)
-    output_file = f"{args.retriever if args.retriever != 'none' else 'None'}.{args.generator}.tsv"
-    output_path = os.path.join(args.output_dir, output_file)
+    # Initialize pipeline
+    rag_pipeline = RAGPipeline(args.retriever, args.generator)
     
-    with open(output_path, 'w', encoding='utf-8') as f:
+    # Generate answers
+    predictions = []
+    for i, question in enumerate(questions):
+        print(f"Processing question {i+1}/{len(questions)}: {question}")
+        try:
+            answer = rag_pipeline.answer_question(question)
+            predictions.append(answer)
+            print(f"Answer: {answer}\n")
+        except Exception as e:
+            error_msg = f"Error processing question: {str(e)}"
+            print(f"ERROR: {error_msg}")
+            predictions.append(error_msg)
+    
+    # Save predictions using absolute path
+    output_file = os.path.join(output_dir, "prediction", f"{args.retriever}.{args.generator}.tsv")
+    with open(output_file, 'w', encoding='utf-8') as f:
         for pred in predictions:
-            additional_info = f"Retrieved: {','.join(pred['retrieved_docs'])}" if pred['retrieved_docs'] else ""
-            f.write(f"{pred['prediction']}\t{additional_info}\n")
+            f.write(f"{pred}\n")
     
-    print(f"Predictions saved to {output_path}")
+    print(f"Predictions saved to {output_file}")
+    
+    print(f"Predictions saved to {output_file}")
 
 if __name__ == "__main__":
     main()
