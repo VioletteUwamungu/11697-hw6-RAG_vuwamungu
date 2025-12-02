@@ -1,0 +1,106 @@
+{
+  "summary": {
+    "total_systems_analyzed": 6,
+    "best_llm_system": "aws.local",
+    "best_f1_system": "aws.aws",
+    "avg_llm_across_systems": 2.415873015873016,
+    "avg_f1_across_systems": 0.03811377906296839,
+    "requirements_met": true,
+    "requirement_checks": {
+      "aws.aws": {
+        "multiple_choice": true,
+        "factoid": true,
+        "list": true
+      },
+      "aws.local": {
+        "multiple_choice": true,
+        "factoid": true,
+        "list": true
+      },
+      "local.aws": {
+        "multiple_choice": true,
+        "factoid": true,
+        "list": true
+      },
+      "local.local": {
+        "multiple_choice": true,
+        "factoid": true,
+        "list": true
+      },
+      "None.aws": {
+        "multiple_choice": true,
+        "factoid": true,
+        "list": true
+      },
+      "None.local": {
+        "multiple_choice": true,
+        "factoid": true,
+        "list": true
+      }
+    }
+  },
+  "system_performance": [
+    {
+      "System": "aws.aws",
+      "Avg LLM Score": 1.8476190476190477,
+      "Avg F1 Score": 0.06271883214476723,
+      "Retriever": "aws",
+      "Generator": "aws"
+    },
+    {
+      "System": "aws.local",
+      "Avg LLM Score": 3.7142857142857144,
+      "Avg F1 Score": 0.04396684779580508,
+      "Retriever": "aws",
+      "Generator": "local"
+    },
+    {
+      "System": "local.aws",
+      "Avg LLM Score": 1.7809523809523808,
+      "Avg F1 Score": 0.03852366123457247,
+      "Retriever": "local",
+      "Generator": "aws"
+    },
+    {
+      "System": "local.local",
+      "Avg LLM Score": 3.6,
+      "Avg F1 Score": 0.03796595790832282,
+      "Retriever": "local",
+      "Generator": "local"
+    },
+    {
+      "System": "None.aws",
+      "Avg LLM Score": 1.7428571428571429,
+      "Avg F1 Score": 0.045507375294342706,
+      "Retriever": "None",
+      "Generator": "aws"
+    },
+    {
+      "System": "None.local",
+      "Avg LLM Score": 1.8095238095238095,
+      "Avg F1 Score": 0.0,
+      "Retriever": "None",
+      "Generator": "local"
+    }
+  ],
+  "key_findings": [
+    {
+      "finding": "Multiple Choice Performance",
+      "description": "Average LLM score for multiple_choice questions: 2.500",
+      "best_system": "local.local",
+      "avg_score": 2.5000000000000004
+    },
+    {
+      "finding": "Factoid Performance",
+      "description": "Average LLM score for factoid questions: 2.436",
+      "best_system": "aws.local",
+      "avg_score": 2.4361111111111113
+    },
+    {
+      "finding": "List Performance",
+      "description": "Average LLM score for list questions: 2.300",
+      "best_system": "aws.local",
+      "avg_score": 2.3000000000000003
+    }
+  ]
+}
