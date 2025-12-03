@@ -21,7 +21,7 @@ class BaseRetriever:
             if filename.endswith('.txt'):
                 with open(os.path.join(self.corpus_path, filename), 'r', encoding='utf-8') as f:
                     content = f.read()
-                    # Simple chunking - you can make this more sophisticated
+                    # Simple chunking
                     chunks = self._chunk_text(content, chunk_size=500, overlap=50)
                     documents.extend(chunks)
         return documents

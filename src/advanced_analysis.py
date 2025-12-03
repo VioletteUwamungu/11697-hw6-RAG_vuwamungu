@@ -62,7 +62,7 @@ def load_question_types():
         return {}
 
 def categorize_question_type_fallback(question_text):
-    """Fallback categorization if question_type column is missing"""
+    """Fallback categorization """
     question_lower = question_text.lower()
     
     # Check for multiple choice patterns (options A, B, C, D)

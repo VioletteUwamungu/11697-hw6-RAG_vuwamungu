@@ -2,8 +2,8 @@ import boto3
 import json
 import os
 import pickle
-import faiss  # ADD THIS IMPORT
-import numpy as np  # ADD THIS IMPORT
+import faiss 
+import numpy as np  
 
 from typing import List, Tuple
 from .base_retriever import BaseRetriever

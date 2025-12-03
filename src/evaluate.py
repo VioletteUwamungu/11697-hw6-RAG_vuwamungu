@@ -36,7 +36,7 @@ def llm_judge_evaluation_bedrock(questions, predictions, ground_truths, bedrock_
     """Use Claude via AWS Bedrock to evaluate answer quality on scale 1-5"""
     scores = []
     
-    # Use the ACTIVE models from your account
+    # ACTIVE models from my account
     active_models = [
         'anthropic.claude-3-7-sonnet-20250219-v1:0',  # Claude 3.7 Sonnet - newest and best
         'anthropic.claude-3-5-haiku-20241022-v1:0',   # Claude 3.5 Haiku - fast and cheap
